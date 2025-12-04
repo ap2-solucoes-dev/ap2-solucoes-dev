@@ -4,8 +4,6 @@
 
 Bem-vindo ao perfil oficial da **Ap2 Soluções** no GitHub! Somos uma equipe apaixonada por tecnologia, dedicada a entregar soluções de software de alta qualidade, inovadoras e escaláveis.
 
----
-
 ## 🛠️ O que fazemos
 
 <!-- - 💻 **Desenvolvimento de Software:** Aplicações web e mobile sob medida. -->
